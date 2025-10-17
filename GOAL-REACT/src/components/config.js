@@ -1,5 +1,5 @@
 const config = {
-    url: "http://localhost:7002"
+    url: "http://localhost:2030/springbootgoal"
 }
 
 export default config;
